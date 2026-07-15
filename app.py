@@ -4,7 +4,7 @@ import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
 # Load model from local folder by default, or from a Hugging Face repo if provided
-model_path = os.getenv("HF_MODEL_REPO", "sentiment_model")
+model_path = os.getenv("HF_MODEL_REPO", "TohitPst555/multilingual-sentiment-analysis")
 
 tokenizer = AutoTokenizer.from_pretrained(model_path)
 model = AutoModelForSequenceClassification.from_pretrained(model_path)
