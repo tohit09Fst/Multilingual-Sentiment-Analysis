@@ -1,0 +1,14 @@
+sentiment_model/
+*.pyc
+__pycache__/
+*.pth
+*.pt
+.DS_Store
+.env
+.venv/
+venv/
+*.log
+.ipynb_checkpoints/
+.vscode/
+sentiment_analysis.csv
+

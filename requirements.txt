@@ -1,0 +1,8 @@
+streamlit
+datasets
+pandas
+transformers
+torch
+sentencepiece
+accelerate
+huggingface_hub
